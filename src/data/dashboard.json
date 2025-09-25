@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cspm",
+    "title": "CSPM Executive Dashboard",
+    "widgets": [
+      {
+        "id": "cloud-accounts-1",
+        "title": "Cloud Accounts",
+        "type": "pie",
+        "lastUpdated": "2025-09-25T10:00:00Z",
+        "data": {
+          "total": 4,
+          "series": [
+            { "name": "Connected", "value": 2, "color": "#3b82f6" },
+            { "name": "Not Connected", "value": 2, "color": "#e0e7ff" }
+          ]
+        }
+      },
+      {
+        "id": "risk-assessment-2",
+        "title": "Cloud Account Risk Assessment",
+        "type": "pie",
+        "lastUpdated": "2025-09-25T11:00:00Z",
+        "data": {
+          "total": 9659,
+          "series": [
+            { "name": "Passed", "value": 7253, "color": "#10b981" },
+            { "name": "Failed", "value": 1089, "color": "#ef4444" },
+            { "name": "Warning", "value": 680, "color": "#f59e0b" },
+            { "name": "Not available", "value": 38, "color": "#9ca3af" }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "cwpp",
+    "title": "CWPP Dashboard",
+    "widgets": [
+      {
+        "id": "namespace-alerts-3",
+        "title": "Top 5 Namespace Specific Alerts",
+        "type": "stat",
+        "lastUpdated": "2025-09-24T14:20:00Z",
+        "data": {
+          "message": "No Graph data available"
+        }
+      }
+    ]
+  },
+  {
+    "id": "registry-scan",
+    "title": "Registry Scan",
+    "widgets": []
+  }
+]
